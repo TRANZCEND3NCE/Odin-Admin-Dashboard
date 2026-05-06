@@ -1,0 +1,87 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Inter', system-ui, sans-serif;
+}
+
+.container {
+	display: grid;
+	grid-template-columns: 240px 1fr;
+	grid-template-rows: 160px 1fr;
+	height: 100vh;
+}
+
+.sidebar {
+	grid-row: 1 / 3;
+	background: rgb(18, 18, 43);
+	color: white;
+	padding: 24px;
+	display: flex;
+	flex-direction: column;
+}
+
+.sidebar h1 {
+	margin-bottom: 32px;
+	font-size: 20px;
+}
+
+.nav {
+	list-style: none;
+}
+
+.nav li {
+	margin: 12px 0;
+	font-weight: 500;
+}
+
+.nav a {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	text-decoration: none;
+	color: white;
+	padding: 10px;
+	border-radius: 8px;
+	transition: 0.2s;
+}
+
+/* .nav a:hover {
+	background: #2c2c2c;
+} */
+
+.nav a:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.logo-dashboard {
+	display: flex;
+	gap: 10px;
+}
+
+.logo-dashboard .icon svg {
+	width: 24px;
+	height: 24px;
+	fill: currentColor;
+}
+
+.nav a:hover .icon svg {
+  transform: scale(1.1) translateX(2px);
+}
+
+.bottom {
+	margin-top: auto;
+}
+
+.icon {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.icon svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+	transition: transform 0.2s ease;
+}

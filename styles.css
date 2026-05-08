@@ -85,7 +85,9 @@
 .header {
 	background: white;
 	padding: 16px 32px;
-	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+	position: relative;
+	z-index: 10;
+	box-shadow: 0 10px 15px -10px rgba(0,0,0,0.5);
 }
 
 .header .top-header {
@@ -163,4 +165,93 @@
 
 .avatar-large {
 	width: 56px;
+}
+
+.greeting p {
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.actions button {
+	background-color: rgb(18, 18, 43);
+	color: white;
+	border: none;
+	border-radius: 20px;
+	padding: 8px 18px;
+	margin-left: 10px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.actions button:hover {
+	background-color: rgb(13, 13, 139);
+	outline: 1px solid rgb(18, 18, 43);
+}
+
+.actions button:active {
+	background-color: rgb(88, 15, 15);
+}
+
+.main {
+	display: grid;
+	grid-template-columns: 3fr 1fr;
+	gap: 24px;
+	padding: 24px;
+	background-color: rgb(223, 237, 250);
+}
+
+.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-full, minmax(300px, 1fr));
+	gap: 24px;
+}
+
+.card {
+	background-color: white;
+	padding: 24px;
+	border-radius: 8px;
+	border-left: 5px solid orange;
+	display: flex;
+	flex-direction: column;
+	margin-top: 15px;
+}
+
+.card p {
+	font-size: 16px;
+	color: rgb(107, 114, 128);
+	margin-top: 6px;
+}
+
+.icon-btn svg {
+	width: 20px;
+	height: 20px;
+}
+
+.icons {
+	display: flex;
+	justify-content: flex-end;
+	gap: 16px;
+	margin-top: auto;
+}
+
+.icon-btn {
+	background: none;
+	border: none;
+	cursor: pointer;
+	padding: 6px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 6px;
+	transition: all 0.2s ease;
+}
+
+.icon-btn:hover {
+	background-color: rgb(241, 245, 249);
+	color: rgb(70, 40, 63);
+	transform: scale(1.1);
+}
+
+.icon-btn:active {
+	transform: scale(0.95);
 }
